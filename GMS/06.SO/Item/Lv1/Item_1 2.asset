@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1f17dc578f92b0b448bd3b4da4233e2c, type: 3}
+  m_Name: Item_1 2
+  m_EditorClassIdentifier: 
+  itemType: 0
+  itemKey: 2
+  buyCount: 25
+  itemDesc: "\uC774\uB3D9 \uC18D\uB3C4 +1 \uC99D\uAC00"
+  itemName: "\uC18D\uB3C4 \uC99D\uAC15 Lv1"
+  statPiece: {fileID: 11400000, guid: ccdf99925e916e341a2e3bcd9cff3f4c, type: 2}
+  itemSprite: {fileID: -2028010675, guid: 08a50a249b8ffe84caa4f3d9a60db0dd, type: 3}
